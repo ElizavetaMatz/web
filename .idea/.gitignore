@@ -13,3 +13,9 @@ __pycache__/
 *.pyc
 venv/
 .venv/
+*.py[cod]
+*.db
+.env
+.vscode/
+.idea/
+.DS_Store
